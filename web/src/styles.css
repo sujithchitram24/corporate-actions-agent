@@ -1,0 +1,15 @@
+:root { font-family: system-ui, sans-serif; color: #1d1d1f; background: #f6f7f9; }
+main { max-width: 880px; margin: 2rem auto; padding: 0 1rem; }
+.lede { color: #555; }
+textarea { width: 100%; font: inherit; padding: .6rem; margin: .4rem 0 .8rem; box-sizing: border-box; }
+button { background: #1f5eff; color: white; border: 0; border-radius: 6px; padding: .5rem 1rem; margin: 0 .4rem .4rem 0; cursor: pointer; }
+button.secondary { background: #e6e9ef; color: #1d1d1f; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.badge { padding: .15rem .5rem; border-radius: 999px; background: #e6e9ef; font-weight: 600; }
+.badge.approved { background: #d7f5dd; } .badge.rejected, .badge.needs_review { background: #ffe0e0; } .badge.awaiting_approval { background: #fff1c2; }
+.steps { display: flex; gap: 1.5rem; padding-left: 1rem; color: #555; }
+.problems, .error { background: #fff4f4; border-left: 4px solid #d33; padding: .5rem 1rem; }
+table { border-collapse: collapse; margin: .8rem 0; background: white; }
+th, td { text-align: left; padding: .3rem .8rem; border-bottom: 1px solid #eee; }
+.review label { display: block; margin-bottom: .5rem; } .review input { margin-left: .5rem; }
+pre { white-space: pre-wrap; background: white; padding: 1rem; border-radius: 6px; }
